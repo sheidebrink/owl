@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Owl body -->
+  <ellipse cx="100" cy="120" rx="60" ry="70" fill="#8b4513"/>
+  
+  <!-- Owl head -->
+  <circle cx="100" cy="70" r="50" fill="#8b4513"/>
+  
+  <!-- Ear tufts -->
+  <path d="M 65 35 Q 60 20 55 30 L 65 45 Z" fill="#5d3a1a"/>
+  <path d="M 135 35 Q 140 20 145 30 L 135 45 Z" fill="#5d3a1a"/>
+  
+  <!-- Eyes background (white) -->
+  <circle cx="80" cy="70" r="20" fill="white"/>
+  <circle cx="120" cy="70" r="20" fill="white"/>
+  
+  <!-- Eyes (pupils) -->
+  <circle cx="80" cy="70" r="12" fill="#2c2c2c"/>
+  <circle cx="120" cy="70" r="12" fill="#2c2c2c"/>
+  
+  <!-- Eye highlights -->
+  <circle cx="83" cy="67" r="5" fill="white" opacity="0.8"/>
+  <circle cx="123" cy="67" r="5" fill="white" opacity="0.8"/>
+  
+  <!-- Beak -->
+  <path d="M 100 80 L 95 90 L 105 90 Z" fill="#cd853f"/>
+  
+  <!-- Wings -->
+  <ellipse cx="60" cy="130" rx="25" ry="40" fill="#5d3a1a" transform="rotate(-20 60 130)"/>
+  <ellipse cx="140" cy="130" rx="25" ry="40" fill="#5d3a1a" transform="rotate(20 140 130)"/>
+  
+  <!-- Chest feather detail -->
+  <ellipse cx="100" cy="130" rx="30" ry="35" fill="#d2691e" opacity="0.6"/>
+  
+  <!-- Feet -->
+  <path d="M 85 180 L 80 190 M 85 180 L 85 190 M 85 180 L 90 190" stroke="#cd853f" stroke-width="3" fill="none"/>
+  <path d="M 115 180 L 110 190 M 115 180 L 115 190 M 115 180 L 120 190" stroke="#cd853f" stroke-width="3" fill="none"/>
+</svg>

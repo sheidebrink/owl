@@ -10,6 +10,14 @@ body {
   background: #f5f5f5;
 }
 
+:root {
+  --owl-primary: #8b4513;
+  --owl-secondary: #d2691e;
+  --owl-accent: #cd853f;
+  --owl-dark: #5d3a1a;
+  --owl-light: #f4a460;
+}
+
 .container {
   display: flex;
   flex-direction: column;
@@ -17,12 +25,39 @@ body {
 }
 
 .toolbar {
-  background: #2c3e50;
-  padding: 10px;
+  background: linear-gradient(135deg, var(--owl-dark) 0%, var(--owl-primary) 100%);
+  padding: 10px 15px;
   display: flex;
   gap: 15px;
   align-items: center;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.app-branding {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-right: 15px;
+  border-right: 2px solid rgba(255,255,255,0.2);
+}
+
+.owl-icon {
+  font-size: 28px;
+  line-height: 1;
+  animation: owl-blink 4s infinite;
+}
+
+@keyframes owl-blink {
+  0%, 48%, 52%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.app-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 0.5px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
 }
 
 .nav-controls {
@@ -42,14 +77,16 @@ button {
 }
 
 #back-btn, #forward-btn, #reload-btn {
-  background: #34495e;
+  background: rgba(255,255,255,0.15);
   color: white;
   width: 40px;
   font-size: 18px;
+  border: 1px solid rgba(255,255,255,0.2);
 }
 
 #back-btn:hover, #forward-btn:hover, #reload-btn:hover {
-  background: #4a5f7f;
+  background: rgba(255,255,255,0.25);
+  border-color: rgba(255,255,255,0.4);
 }
 
 #url-input {
@@ -61,12 +98,13 @@ button {
 }
 
 #go-btn {
-  background: #3498db;
+  background: var(--owl-secondary);
   color: white;
+  font-weight: 600;
 }
 
 #go-btn:hover {
-  background: #2980b9;
+  background: var(--owl-light);
 }
 
 .recording-controls {
@@ -79,6 +117,7 @@ button {
   background: #e74c3c;
   color: white;
   font-weight: bold;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
 }
 
 .record-btn:hover {
@@ -88,6 +127,7 @@ button {
 .record-btn.recording {
   background: #27ae60;
   animation: pulse 1.5s infinite;
+  box-shadow: 0 0 15px rgba(39, 174, 96, 0.5);
 }
 
 @keyframes pulse {
@@ -148,8 +188,9 @@ webview {
 
 .metrics-panel h3 {
   font-size: 14px;
-  color: #2c3e50;
+  color: var(--owl-dark);
   margin-bottom: 10px;
+  font-weight: 700;
 }
 
 #metrics-display {
@@ -218,7 +259,8 @@ webview {
 .modal-header h2 {
   margin: 0;
   font-size: 20px;
-  color: #2c3e50;
+  color: var(--owl-dark);
+  font-weight: 700;
 }
 
 .close-btn {
@@ -254,8 +296,8 @@ webview {
 }
 
 .recording-item:hover {
-  background: #e8f4f8;
-  border-color: #3498db;
+  background: #fff5e6;
+  border-color: var(--owl-secondary);
 }
 
 .recording-item h3 {
@@ -299,10 +341,11 @@ webview {
 
 .viewer-section h3 {
   font-size: 16px;
-  color: #2c3e50;
+  color: var(--owl-dark);
   margin-bottom: 15px;
   padding-bottom: 8px;
-  border-bottom: 2px solid #3498db;
+  border-bottom: 2px solid var(--owl-secondary);
+  font-weight: 700;
 }
 
 .screenshot-grid {
@@ -335,7 +378,7 @@ webview {
 }
 
 .screenshot-info .url {
-  color: #3498db;
+  color: var(--owl-secondary);
   word-break: break-all;
 }
 
@@ -348,7 +391,7 @@ webview {
 }
 
 .metric-item {
-  border-left-color: #3498db;
+  border-left-color: var(--owl-secondary);
 }
 
 .error-item .error-message {

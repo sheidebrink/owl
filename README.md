@@ -1,6 +1,8 @@
-# Electron Browser Recorder
+# 🦉 Owl - Application Performance Monitor
 
-A browser application built with Electron for QA testing, featuring recording capabilities with screenshots, console error tracking, and performance metrics.
+**Giving everyone visibility into the performance of internal applications.**
+
+Owl is a browser application built with Electron for QA testing, featuring recording capabilities with screenshots, console error tracking, and performance metrics. Like an owl watching over the night, Owl keeps a vigilant eye on your application's performance.
 
 ## Features
 
@@ -32,9 +34,9 @@ npm start
 ## Recording Data
 
 Recordings are saved to your user data directory:
-- Windows: `%APPDATA%/electron-browser-recorder/recordings/`
-- macOS: `~/Library/Application Support/electron-browser-recorder/recordings/`
-- Linux: `~/.config/electron-browser-recorder/recordings/`
+- Windows: `%APPDATA%/owl/recordings/`
+- macOS: `~/Library/Application Support/owl/recordings/`
+- Linux: `~/.config/owl/recordings/`
 
 Each recording includes:
 - Screenshots with timestamps and URLs

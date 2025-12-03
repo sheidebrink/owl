@@ -1,13 +1,13 @@
 {
-  "name": "electron-browser-recorder",
+  "name": "owl",
   "version": "1.0.0",
-  "description": "Electron browser with recording capabilities for QA and testing",
+  "description": "Owl - Application Performance Monitor. Giving everyone visibility into the performance of internal applications.",
   "main": "main.js",
   "scripts": {
     "start": "electron .",
     "dev": "electron . --dev"
   },
-  "keywords": ["electron", "browser", "recorder", "qa"],
+  "keywords": ["electron", "browser", "recorder", "qa", "performance", "monitoring", "owl"],
   "author": "",
   "license": "MIT",
   "devDependencies": {
