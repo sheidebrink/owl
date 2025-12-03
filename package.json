@@ -1,0 +1,16 @@
+{
+  "name": "electron-browser-recorder",
+  "version": "1.0.0",
+  "description": "Electron browser with recording capabilities for QA and testing",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev"
+  },
+  "keywords": ["electron", "browser", "recorder", "qa"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0"
+  }
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline';">
+  <title>Browser Recorder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="toolbar">
+      <div class="nav-controls">
+        <button id="back-btn" title="Back">←</button>
+        <button id="forward-btn" title="Forward">→</button>
+        <button id="reload-btn" title="Reload">⟳</button>
+        <input type="text" id="url-input" placeholder="Enter URL...">
+        <button id="go-btn">Go</button>
+      </div>
+      
+      <div class="recording-controls">
+        <button id="record-btn" class="record-btn">● Start Recording</button>
+        <button id="screenshot-btn" disabled>📷 Screenshot</button>
+        <button id="view-recordings-btn">📁 View Recordings</button>
+        <span id="status" class="status"></span>
+      </div>
+    </div>
+
+    <div class="browser-container">
+      <webview id="webview" src="https://qaapp.cottinghambutler.com/"></webview>
+    </div>
+
+    <div class="metrics-panel">
+      <h3>Performance Metrics</h3>
+      <div id="metrics-display">
+        <div class="metric">
+          <span class="metric-label">Load Time:</span>
+          <span id="load-time">-</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">DOM Content Loaded:</span>
+          <span id="dom-loaded">-</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Console Errors:</span>
+          <span id="error-count">0</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Screenshots:</span>
+          <span id="screenshot-count">0</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="recordings-modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Recordings</h2>
+        <button id="close-modal" class="close-btn">×</button>
+      </div>
+      <div id="recordings-list" class="recordings-list">
+        <p class="loading">Loading recordings...</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="recording-viewer" class="modal">
+    <div class="modal-content viewer-content">
+      <div class="modal-header">
+        <h2>Recording Details</h2>
+        <button id="close-viewer" class="close-btn">×</button>
+      </div>
+      <div id="viewer-content" class="viewer-body"></div>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
